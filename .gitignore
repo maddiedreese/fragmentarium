@@ -1,0 +1,14 @@
+# Logs and runtime caches
+.bg-logs/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Large downloaded IIIF scans, crops, and raw web caches
+sources/
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.pdf
