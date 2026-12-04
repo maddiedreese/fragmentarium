@@ -71,6 +71,12 @@ Diagnostic features checked in every witness:
 
 ## 4. Key Verbatim Readings from the Newly Collated Witnesses
 
+### Visual Confirmation Plates (Key Collation Witnesses)
+
+| Mainz `Hs I 280` (1330), fol. 3r (with top-margin gloss) | Mainz `Hs I 218` (mid-14th c.), fol. 45bv (*flentem* branch) | Frauenfeld `Y 128a` (1495), fol. 2r (post-print MS recension) | Strasbourg: Prüss (1493), scan 29 (printed vulgate) |
+| --- | --- | --- | --- |
+| ![Mainz Hs I 280 fol. 3r](../images/f-lwy7/mainz_hs_i_280_1330_fol_3r.jpg) | ![Mainz Hs I 218 fol. 45bv](../images/f-lwy7/mainz_hs_i_218_fol_45bv_flentem.jpg) | ![Frauenfeld Y 128a fol. 2r](../images/f-lwy7/frauenfeld_y128a_1495_fol_2r.jpg) | ![Pruess 1493 scan 29](../images/f-lwy7/pruess_1493_dom3_advent_scan29.jpg) |
+
 ### 4.1. Mainz, Wiss. Stadtbibliothek, Hs I 280 (dated 1330 — copied during Peregrinus's lifetime)
 - **Fol. 3rb (scan 7):** `Est enim contritio triplex: una est cum qua homo dampnatur... Talem contritionem habuit quedam femina que sibi penam iniunxit quam vidit quidam demoniacus ante altare et risit.`
 - **Fol. 3r top margin (contemporary gloss explaining the demoniac's laugh):** `Qui cum interrogaretur quare risisset respondit: Ego rideo de stultitia illius mulieris que se in tantum affligit propter quoddam peccatum quod commisit, pro quo penitenciam iniunxit, et nescit quod quidquid boni fecerit totum perditum est ex quo confiteri erubescit. Quo audito per sacerdotem confessa est, et sic demoniacus eam postmodum non agnovit.`

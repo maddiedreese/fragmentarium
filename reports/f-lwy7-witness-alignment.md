@@ -15,6 +15,16 @@ Three independently citable witnesses of **Peregrinus de Oppeln (Peregrinus Opol
 
 *(Note: Both printed editions share the same printed vulgate recension of Dominica III in Adventu, and both substitute a different Christmas Vigil sermon on `Cras egrediemini et Dominus erit vobiscum` [2 Chron. 20:17] in place of the manuscript tradition's `Sanctificamini, cras enim faciet Dominus` [Josh. 3:5].)*
 
+### Confirmation Plates
+
+| Ghent `HS.2583/181`, `fol. [1]v–[2]r` | Munich BSB `Clm 2948`, fol. 4r (*Dom. III in Adventu*) | Munich BSB `Clm 2948`, fol. 4v (*Dom. III in Adventu*) |
+| --- | --- | --- |
+| ![Ghent HS.2583/181 fol. 1v-2r](../images/f-lwy7/ghent_hs2583_181_fol_1v_2r.jpg) | ![Clm 2948 fol. 4r](../images/f-lwy7/clm2948_fol_4r_dom3_advent.jpg) | ![Clm 2948 fol. 4v](../images/f-lwy7/clm2948_fol_4v_dom3_advent.jpg) |
+
+| Munich BSB `Clm 2948`, fol. 6r (*Vigilia Nativitatis*) | Munich BSB `Clm 2948`, fol. 6v (*Vigilia Nativitatis*) | Strasbourg: Prüss (1493), scan 29 (*Dom. III in Adventu*) |
+| --- | --- | --- |
+| ![Clm 2948 fol. 6r](../images/f-lwy7/clm2948_fol_6r_vigilia_nativ.jpg) | ![Clm 2948 fol. 6v](../images/f-lwy7/clm2948_fol_6v_vigilia_nativ.jpg) | ![Pruess 1493 scan 29](../images/f-lwy7/pruess_1493_dom3_advent_scan29.jpg) |
+
 ---
 
 ## 2. Alignment Part A — Dominica III in Adventu (Ghent `fol. [2]r–v`)

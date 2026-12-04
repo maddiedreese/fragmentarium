@@ -7,6 +7,10 @@ The Fragmentarium IIIF manifest (`https://fragmentarium.ms/metadata/iiif/F-lwy7/
 - **Image 1 (`DS.2`, 7890 × 6365 px)**, catalogued as `fol. [2]v–[1]r`
 - **Image 2 (`DS.5`, 7839 × 6347 px)**, catalogued as `fol. [1]v–[2]r`
 
+| Ghent `HS.2583/181`, `fol. [1]v–[2]r` (`DS.5`: Leaf 2v left / Leaf 1r right) | Ghent `HS.2583/181`, `fol. [2]v–[1]r` (`DS.2`: Leaf 1v left / Leaf 2r right) |
+| --- | --- |
+| ![Ghent HS.2583/181 fol. 1v-2r](../images/f-lwy7/ghent_hs2583_181_fol_1v_2r.jpg) | ![Ghent HS.2583/181 fol. 2v-1r](../images/f-lwy7/ghent_hs2583_181_fol_2v_1r.jpg) |
+
 Textual continuity and liturgical sequence establish that the bifolium is numbered in **reverse codicological order** in the Fragmentarium manifest (the sheet was folded inside-out relative to its original quire position):
 
 1. **True Leaf 1** = Fragmentarium **`fol. [2]r` (`img2` right, 28 lines) → `fol. [2]v` (`img1` left, ~28 lines)**: **Dominica III in Adventu** (*Cum audisset Iohannes in vinculis*, Matt. 11:2–10). The argument flows without interruption from the final line of `fol. [2]r` (`Mitte ergo istos duos nuncios`) directly to line 1 of `fol. [2]v` (`Si dicis istam contricionem nunquam habui: ego docebo te qualiter eam acquiras`), then continues through the alternative interpretation of the two messengers (Elijah and the publican), Christ's reply (`ceci vident et claudi ambulant`), the woman with the flux of blood, the fiery serpents (Num. 21), and the *exemplum* of the robber knight.

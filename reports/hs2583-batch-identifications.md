@@ -32,6 +32,10 @@
 
 ### Direct Transcription & Witness Alignment (`fol. [1]r`, canvas 0)
 
+| `HS.2583/228` (`F-0qke`), `fol. [1]r` (*Cadendi occasio*) | `HS.2583/228` (`F-0qke`), `fol. [1]v` (*Lauda Sion*) |
+| --- | --- |
+| ![HS.2583/228 fol. 1r](../images/hs2583-batch/hs2583_228_F-0qke_fol_1r_cadendi_occasio.jpg) | ![HS.2583/228 fol. 1v](../images/hs2583-batch/hs2583_228_F-0qke_fol_1v_lauda_sion.jpg) |
+
 | `HS.2583/228` (`F-0qke`, fol. [1]r) | Guillelmus Peraldus (*Guilielmi Alverni Opera Omnia* II, 1674, p. 104a–b) |
 | --- | --- |
 | **Col. a:** `[C]adendi occasio e(st) p(ri)mo alicui altitudo loci. Unde facile in alto se c(on)sistentem c(on)tingit p(re)cipitari et de vita p(er)iclitari. Qui vult sibi cavere a casu fugiat honores et alias altitudines. S(ecundum) Ie(ronimum): Cave honores quos si(ne) culpa tene(re) no(n) potes. Sublimitas en(im) honor(um) mag(ni)tudo e(st) sceler(is). 2o pedu(m) infirmitas [quam] qui h(abe)t necesse h(abe)t quiescere...` | **p. 104a:** `Sequuntur enim ista quae solent esse occasio cadendi alicui. Primum est altitudo loci. Bern. Facile est in alto se continentem obstupescere & de vita periclitari. Qui vult ergo sibi cavere a casu, fugiat honores & alias altitudines. Hieron. Cave, honores quos sine culpa tenere non potes, sublimitas honorum magnitudo est scelerum ... Secundum est pedum infirmitas, quam qui patitur, necesse habet quiescere...` |
@@ -55,6 +59,10 @@
 - **Genre & structural identification:** Canon-law and sacramental commentary **De matrimonio** structured around bold display-script hexameter verse lemmas, closely parallel in genre, formula (`Postquam auctor dixit de illis que impediunt matrimonium...`), and doctrinal content to the commentary tradition on **Adam of Aldersbach's *Summula de Summa Raymundi*** (the versified abridgment of Raymond of Peñafort's *Summa de poenitentia et matrimonio*).
 
 ### Direct Transcription of Key Passages
+
+| `HS.2583/162` (`F-orcw`), `fol. [16]r` (*matris munium*) | `HS.2583/162` (`F-orcw`), `fol. [16]v` (`... crimine iungi tibi` / Hostiensis) |
+| --- | --- |
+| ![HS.2583/162 fol. 16r](../images/hs2583-batch/hs2583_162_F-orcw_fol_16r_matris_munium.jpg) | ![HS.2583/162 fol. 16v](../images/hs2583-batch/hs2583_162_F-orcw_fol_16v_crimine_iungi_tibi.jpg) |
 
 - **`fol. [1]r` (canvas 0, strip):** discusses the distinction between `in foro penitencie` and `in foro iudiciali` regarding marriage (`sine fine mundi non foret matrimonium...`).
 - **`fol. [3]r` (canvas 4, strip):**
@@ -81,6 +89,10 @@
 ### Direct Transcription of Key Passages
 
 - **`fol. [1]r` (canvas 0, right page, col. a):** expounds **John 10:8–9** (`... intrat per ostium ... oves non audiebant eos ... ostium ovium ... dicit Augustinus super Iohannem`).
+
+| `HS.2583/182` (`F-516x`), `fol. [2]v–[1]r` (canvas 0) | `HS.2583/182` (`F-516x`), `fol. [1]v–[2]r` (canvas 1: John 10:14–16) |
+| --- | --- |
+| ![HS.2583/182 fol. 2v-1r](../images/hs2583-batch/hs2583_182_F-516x_fol_2v_1r.jpg) | ![HS.2583/182 fol. 1v-2r](../images/hs2583-batch/hs2583_182_F-516x_fol_1v_2r.jpg) |
 - **`fol. [1]v` (canvas 1, left page, cols. a–b):** continues exposition of the pastoral office (`promiserat quod sit sollicitus ... oves ... pastor ... quod omnia que desiderat ...`).
 - **`fol. [2]r` (canvas 1, right page, col. a):** continuous verse-by-verse commentary on **John 10:14–16**:
   > `... dicit: Ego sum pastor bonus et cognosco oves meas et cognoscunt me mee ... id est ego diligo [eas] et ipse me diligunt ... subdit: Sicut novit me Pater et ego agnosco Patrem ... exponit Augustinus ... et animam meam pono pro ovibus meis ... Et alias oves habeo que non sunt [ex hoc] ovili .i. iudaico gen[tilium] ... [et illas oportet me] adducere ... [et] fiet unum ovile .i. una ecclesia ... [et unus] pastor...`
@@ -110,6 +122,8 @@ Fragmentarium's catalogue notes on all four records state that they "probably co
 ### 4.1 `HS.2583/084` (`F-vui8`) — Verbatim Eucharistic Hymn *Ave verum corpus*
 
 - **Fragmentarium record:** `https://fragmentarium.ms/overview/F-vui8` (1 trimmed bifolium, 98 × 147 mm).
+
+![HS.2583/084 (F-vui8) Ave verum corpus](../images/hs2583-batch/hs2583_084_F-vui8_ave_verum_corpus.jpg)
 - **Direct transcription (`fol. [2]v–[1]r`, canvas 0, bottom 4 lines):**
   > `Ave ve[rum] corpus natum de Maria virgine, vere passum`
   > `immolatu(m) in cruce pro homine, cuius latus perforatum unda fluxit`

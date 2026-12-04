@@ -7,6 +7,10 @@
 | Fragmentarium F-lwy7 IIIF manifest | `https://fragmentarium.ms/metadata/iiif/F-lwy7/manifest.json` | Full manifest metadata; two canvases: `fol. [2]v–[1]r` (`DS.2`, 7890×6365) and `fol. [1]v–[2]r` (`DS.5`, 7839×6347) | Downloaded full-resolution images via ExLibris IIIF service (`adore.ugent.be` direct link returned 10-byte error); cropped all 4 pages into high-res bands and enhanced zooms. |
 | Prior reading notes (image-only & assisted) | `https://raw.githubusercontent.com/aaymeloglu/fragmentarium/main/fragments/F-lwy7/readings/batch-2026-10-11-native-retry-image-only.json` and `batch-2026-10-11-assisted.json` | Consulted only **after** completing independent image-only reading of `fol. [2]r`, `fol. [2]v`, `fol. [1]r`, `fol. [1]v` | Confirmed prior readings had not established the reverse reading order or identified the containing collection. |
 
+| Ghent `HS.2583/181` (`F-lwy7`, `fol. [1]v–[2]r`) | Ghent `HS.2583/181` (`F-lwy7`, `fol. [2]v–[1]r`) |
+| --- | --- |
+| ![Ghent HS.2583/181 fol. 1v-2r](../images/f-lwy7/ghent_hs2583_181_fol_1v_2r.jpg) | ![Ghent HS.2583/181 fol. 2v-1r](../images/f-lwy7/ghent_hs2583_181_fol_2v_1r.jpg) |
+
 ---
 
 ## 2. Database and Full-Text Search Log

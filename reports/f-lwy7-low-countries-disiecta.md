@@ -14,6 +14,10 @@ To test whether any sister leaf (*membra disiecta*) from the same Peregrinus de 
 - 15th-century *Gothica Cursiva* with distinctive red underlining of lemmata/authorities, red capital strokes, and red initials.
 - Text: Peregrinus de Oppeln, *Sermones de tempore* (reworked recension).
 
+| Target Reference: Ghent `HS.2583/181` (`F-lwy7`, `fol. [1]v–[2]r`) | Target Reference: Ghent `HS.2583/181` (`F-lwy7`, `fol. [2]v–[1]r`) |
+| --- | --- |
+| ![Ghent HS.2583/181 fol. 1v-2r](../images/f-lwy7/ghent_hs2583_181_fol_1v_2r.jpg) | ![Ghent HS.2583/181 fol. 2v-1r](../images/f-lwy7/ghent_hs2583_181_fol_2v_1r.jpg) |
+
 ## Visually Inspected Non-Ghent-UB Low Countries Candidates
 
 | Fragmentarium ID | Repository & Shelfmark | Catalog Title | Date | Dimensions | Physical / Script Verdict |

@@ -4,11 +4,5 @@ __pycache__/
 *.pyc
 .DS_Store
 
-# Large downloaded IIIF scans, crops, and raw web caches
+# Raw downloaded IIIF caches and scratch crops (curated confirmation plates live in images/)
 sources/
-*.jpg
-*.jpeg
-*.png
-*.tif
-*.tiff
-*.pdf
